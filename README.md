@@ -4,7 +4,7 @@
 
 I use these six skills in Claude Code and Codex to build [Viventium AI](https://www.viventium.ai/). Each one is a set of instructions I got tired of typing.
 
-**[Download all six skills](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/awesome-skills.zip)** · [Which skill should I use?](#which-skill-do-i-use) · [How I use them](https://adrienbeyk.substack.com/p/over-300000-worth-of-tokens-used)
+**[Download all six skills](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/awesome-skills.zip)** · [Which skill should I use?](#which-skill-do-i-use) · [How I use them](https://medium.com/@adrienbeyk/i-had-to-correct-my-ai-938-times-but-now-i-use-these-six-skills-d184d54db906)
 
 ![Six keys labeled with the commands for Claude Code](images/six-skills.png)
 
