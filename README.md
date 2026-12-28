@@ -1,6 +1,7 @@
 # Adrien Beyk’s AWESOME SKILLS
 
-**Skills to Complete Large Projects without AI Slop or Drift from Original Requirements (for Claude Code & Codex)**
+**Skills to Complete Large Projects without AI Slop or Drift from Original Requirements**<br>
+For **Claude Code** and **Codex**
 
 I got tired of typing the same instructions while building [Viventium AI](https://www.viventium.ai/). So I turned them into six skills.
 
