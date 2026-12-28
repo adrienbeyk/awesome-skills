@@ -1,22 +1,26 @@
 # Adrien Beyk’s AWESOME SKILLS
 
-**Skills to Complete Large Projects without AI Slop or Drift from Original Requirements.**
+**Skills to Complete Large Projects without AI Slop or Drift from Original Requirements (for Claude Code & Codex)**
 
-I use these six skills in Claude Code and Codex to build [Viventium AI](https://www.viventium.ai/). Each one is a set of instructions I got tired of typing.
+I got tired of typing the same instructions while building [Viventium AI](https://www.viventium.ai/). So I turned them into six skills.
 
 **[Download all six skills](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/awesome-skills.zip)** · [Which skill should I use?](#which-skill-do-i-use) · [How I use them](https://medium.com/@adrienbeyk/i-had-to-correct-my-ai-938-times-but-now-i-use-these-six-skills-d184d54db906)
 
 ![Six keys labeled with the commands for Claude Code](images/six-skills.png)
 
-## Start here
+## Install
 
-Unzip the download. Copy each skill folder you want into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Keep the files inside each folder together.
+From your project folder, run this with Node.js 22.20 or newer. Choose the skills you want.
 
-Open a new session. In Claude Code, type `/align` followed by your request. In Codex, use `$align`. The same prefix works for the other five skills.
+```sh
+npx skills add adrienbeyk/awesome-skills
+```
+
+Or [download the ZIP](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/awesome-skills.zip) and unzip it. Copy each skill folder you want into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Keep the files inside each folder together.
+
+Start a new chat. Type <kbd>/align</kbd> in **Claude Code** or <kbd>$align</kbd> in **Codex**, then add your request. The same prefixes work for all six skills.
 
 ## Which skill do I use?
-
-Click a skill name to open its repository. Each one includes the full instructions and examples for both tools.
 
 ### I’m starting a new task
 
