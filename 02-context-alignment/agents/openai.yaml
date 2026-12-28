@@ -1,0 +1,4 @@
+interface:
+  display_name: "02 - Context - Alignment"
+  short_description: "Check actual work against the full context"
+  default_prompt: "Use $02-context-alignment to assess this work against its verbatim context and fresh evidence."

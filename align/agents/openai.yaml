@@ -1,0 +1,7 @@
+interface:
+  display_name: "Align"
+  short_description: "Lock work to the exact user prompt"
+  default_prompt: "Use $align to lock this task to my exact prompt and success criteria."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+I want to know where we meant to go, where we are today and how we got here. Go back to the actual work. For each thing I asked for, show me what you checked and what happened.
+
+If a check failed, tell me how it affects someone using the result. If you couldn't check it, say so. Keep the evidence with the original request so the next person can follow it.

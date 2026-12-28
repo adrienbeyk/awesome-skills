@@ -1,0 +1,7 @@
+interface:
+  display_name: "Aligned Intervals"
+  short_description: "Urgent delivery with measured alignment checks"
+  default_prompt: "Use $aligned-intervals to drive urgent full-plan completion, preserve my prompts, coordinate parallel implementers, and create or reuse a same-project manager task with measured alignment checks at the latest user-approved cadence."
+
+policy:
+  allow_implicit_invocation: false

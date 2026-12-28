@@ -1,0 +1,4 @@
+interface:
+  display_name: "RACI — Research to delivery"
+  short_description: "Study proven examples, deliver, test and improve"
+  default_prompt: "Use $raci to study strong examples and evidence, build a practical checklist, then produce and verify the requested delivery."

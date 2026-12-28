@@ -1,0 +1,4 @@
+interface:
+  display_name: "01 - Build - Context"
+  short_description: "Build a complete verbatim context bank"
+  default_prompt: "Use $01-build-context to build or refresh one private, verbatim context file for this subject."
